@@ -21,12 +21,12 @@ import { xxhash3 } from "hash-wasm"
 require("clarify")
 
 const gameHashes = {
-	"031999023e2d4d350316f083bc166dfa": Platform.epic, // base game
-	"9f824d724165b2541b866c4abe6791b1": Platform.epic, // ansel unlock
+	"023b684ad9e0270bed4a0a82d685a4bc": Platform.epic, // base game
+	"feab6885268f174e57688f86f6fb9ac6": Platform.epic, // ansel unlock
 	//"09278760d4943ad21d04921169366d54": Platform.epic, // ansel no collision
 	//"a8752bc4b36a74600549778685db3b4c": Platform.epic, // ansel unlock + no collision
-	"93f969b75ed8406fc219a294ea21d0ac": Platform.steam, // base game
-	"e703184c1d35c23cdde965c34fe42752": Platform.steam, // ansel unlock
+	"440c835b019ab026dbb0aee48aa9552a": Platform.steam, // base game
+	"fe1867aa38e373ef0592611416129c67": Platform.steam, // ansel unlock
 	//"28607baf7a75271b6924fe0d52263600": Platform.steam, // ansel no collision
 	//"d028074b654cb628ef88ced7b5d3eb96": Platform.steam, // ansel unlock + no collision
 
