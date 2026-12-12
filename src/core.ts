@@ -1,4 +1,4 @@
-const FrameworkVersion = "2.33.46"
+const FrameworkVersion = "2.33.47"
 const isDevBuild = false
 
 import * as Sentry from "@sentry/node"
