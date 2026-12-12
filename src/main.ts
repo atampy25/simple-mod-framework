@@ -31,7 +31,7 @@ const gameHashes = {
 	//"d028074b654cb628ef88ced7b5d3eb96": Platform.steam, // ansel unlock + no collision
 
 	// Gamepass/store protects the EXE from reading so we can't hash it, instead we hash the game config
-	"f746ca34f200d67711aac6530c43b4ff": Platform.microsoft
+	"52bce2e92012649190be408d51380492": Platform.microsoft
 } as {
 	[k: string]: Platform
 }
