@@ -402,6 +402,10 @@ export function validateModFolder(modFolder: string): [boolean, string] {
 
 	const manifest: Manifest = json5.parse(window.fs.readFileSync(window.path.join(modFolder, "manifest.json"), "utf8"))
 
+	if (manifest.frameworkVersion.startsWith("3.")) {
+		return [false, "This mod is designed for version 3 of the Simple Mod Framework, but you're on version 2! Follow the instructions on the home page of this app to update your SMF."]
+	}
+
 	for (const contentFolder of [...(manifest.contentFolders || []), ...(manifest.options || []).flatMap((a) => a.contentFolders || [])]) {
 		if (!window.fs.existsSync(window.path.resolve(modFolder, contentFolder))) {
 			return [false, `Invalid content folder "${contentFolder}" due to nonexistent path`]

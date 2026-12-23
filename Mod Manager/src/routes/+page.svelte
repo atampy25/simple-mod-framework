@@ -430,22 +430,14 @@
 	<div>
 		<h1 in:fade>Welcome to the Simple Mod Framework</h1>
 		<br />
-		<div class="inline" in:fade={{ delay: 400 }}>
-			<Button kind="primary" icon={List} href="/modList" data-sveltekit-reload>Enable/disable mods</Button>
+		<div class="bg-neutral-900 rounded-md p-4" in:fade={{ delay: 400 }}>
+			<h2>Version 3 of the Simple Mod Framework has been released!</h2>
+			<br />
+			<p>
+				v3 is a complete overhaul of the framework - it deploys mods hundreds of times faster, fixes many issues, and comes with a host of new features - including support for the whole WoA trilogy and 007: First Light!
+				You can download the new version from Nexus Mods.
+			</p>
 		</div>
-		<div class="inline" in:fade={{ delay: 800 }}>
-			<Button kind="primary" icon={Settings} href="/settings" data-sveltekit-reload>Configure mods</Button>
-		</div>
-		{#if getConfig().developerMode}
-			<div class="inline" in:fade={{ delay: 800 }}>
-				<Button kind="primary" icon={Edit} href="/authoring" data-sveltekit-reload>Author mods</Button>
-			</div>
-		{/if}
-		<div class="inline" in:fade={{ delay: getConfig().developerMode ? 1200 : 800 }}>
-			<Button kind="primary" icon={Info} href="/info" data-sveltekit-reload>More information</Button>
-		</div>
-		<p class="mt-4" in:fade={{ delay: 1600 }}>Need help using mods? Consult the pinned post on the Nexus Mods page.</p>
-		<p class="mt-2" in:fade={{ delay: 2000 }}>Need help making mods? There's extensive documentation available in the Info folder.</p>
 		<div class="mt-4 bg-neutral-900 rounded-md p-4" in:fade={{ delay: 2400 }}>
 			{#await latestGithubRelease}
 				<div class="flex items-center">
@@ -483,7 +475,7 @@
 					{/if}
 				{:else}
 					<div class="flex items-center">
-						<p class="flex-grow">The framework is up to date (version {FrameworkVersion})</p>
+						<p class="flex-grow">This is the latest version of SMFv2 (version {FrameworkVersion})</p>
 						<Checkmark />
 					</div>
 				{/if}
