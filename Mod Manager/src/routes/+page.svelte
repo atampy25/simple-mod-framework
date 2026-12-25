@@ -402,7 +402,7 @@
 			window.child_process.execSync(`"..\\Third-Party\\7z.exe" x "./tempArchive" -aoa -y -o"./staging"`)
 
 			if (window.klaw("./staging", { depthLimit: 0, nodir: true }).length) {
-				window.alert("Error: mod update ZIP has files in the root!")
+				window.alert("This update is designed for version 3 of the Simple Mod Framework, but you're using v2. Follow the instructions on the home page to update to the new version!")
 				throw new Error("Mod update ZIP has files in the root!")
 			}
 
@@ -708,6 +708,12 @@
 	{:else}
 		<p>Extracting files...</p>
 	{/if}
+</Modal>
+
+<Modal alert open modalHeading="Version 3 of the Simple Mod Framework is available" primaryButtonText="OK">
+	<p>v3 is a complete overhaul of the framework - it deploys mods hundreds of times faster, fixes many issues, and comes with a host of new features - including support for the whole WoA trilogy and 007: First Light! You can download the new version from Nexus Mods.</p>
+	<br />
+	<p>You're currently using v2, which won't receive any further updates. Upgrade to v3 for a much better experience!</p>
 </Modal>
 
 <style>
